@@ -1,0 +1,25 @@
+# Datasets and large files
+data/
+*.json
+*.jsonl
+*.parquet
+*.csv
+hr_sample_head.txt
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Pycache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Local checkpoints and models
+qwen-smoke-test-lora/
+qwen-tech-interviewer-lora/
+models/
