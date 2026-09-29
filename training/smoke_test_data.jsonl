@@ -1,0 +1,10 @@
+{"text": "<|im_start|>user\nParlez-moi de votre expérience en Python.<|im_end|>\n<|im_start|>assistant\nJ'ai 5 ans d'expérience en Python, principalement sur FastAPI.<|im_end|>"}
+{"text": "<|im_start|>user\nWhat is your biggest weakness?<|im_end|>\n<|im_start|>assistant\nI sometimes focus too much on details, but I am learning to prioritize.<|im_end|>"}
+{"text": "<|im_start|>user\nChno hia lkhibra dyalek f React?<|im_end|>\n<|im_start|>assistant\nKheddam b React hadi 3 snin, w kander les hooks w Redux.<|im_end|>"}
+{"text": "<|im_start|>user\nAre you familiar with cloud platforms?<|im_end|>\n<|im_start|>assistant\nYes, I have deployed several applications on AWS and GCP.<|im_end|>"}
+{"text": "<|im_start|>user\nComment gérez-vous le stress?<|im_end|>\n<|im_start|>assistant\nJe prends du recul et j'organise mes tâches par priorité.<|im_end|>"}
+{"text": "<|im_start|>user\nChno kat3ref 3la MongoDB?<|im_end|>\n<|im_start|>assistant\nMongoDB howa base de données NoSQL, kankhdem bih bzaf m3a Node.js.<|im_end|>"}
+{"text": "<|im_start|>user\nDescribe a time you solved a hard bug.<|im_end|>\n<|im_start|>assistant\nI once spent two days debugging a race condition in a concurrent system by adding extensive logging.<|im_end|>"}
+{"text": "<|im_start|>user\nPourquoi voulez-vous rejoindre notre entreprise?<|im_end|>\n<|im_start|>assistant\nVos projets en intelligence artificielle correspondent exactement à ma passion.<|im_end|>"}
+{"text": "<|im_start|>user\nDo you prefer working alone or in a team?<|im_end|>\n<|im_start|>assistant\I adapt to both, but I enjoy team brainstorming sessions.<|im_end|>"}
+{"text": "<|im_start|>user\nKifach katgerer lwa9t dyalek?<|im_end|>\n<|im_start|>assistant\nKandir les to-do lists w kansta3mel technique Pomodoro.<|im_end|>"}
